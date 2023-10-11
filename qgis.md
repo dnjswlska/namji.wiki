@@ -8,3 +8,5 @@
  ![사진3](https://github.com/dnjswlska/namji/assets/144136930/a5609896-006e-444b-9390-0acfa1c4efbf)
 3.[레이어 추가-구분자로 분리된 텍스트 레이어 추가]에 들어가서 csv파일을 가져온 후 x필드 경도 Y필드 위도로 적용한 후 적용한다.
  ![사진4](https://github.com/dnjswlska/namji/assets/144136930/c7b49a22-bce1-4365-a910-8b5dc8ce2e55)
+4. [레스터-지오레퍼런서를 들어간 후  ]
+![사진5](https://github.com/dnjswlska/namji/assets/144136930/c447d614-c2d6-4808-948f-7d8574a00e8c)
